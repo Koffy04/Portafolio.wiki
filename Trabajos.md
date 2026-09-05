@@ -1,1 +1,4 @@
-Aclaración, si bien son proyectos personales, muchos de ellos fueron respondabilidad compartida, y en su mayoría tuve como rol representar al grupo en defensa y a los problemas, organizando todo. 
+### FDJ
+
+Trabajo con temática de Renovación UI/UX con temática de resolver una problemática a una institución o empresa, con el objetivo de involucrarnos en la sociedad.
+[Ingeniería Informática y Sociedad.](https://www.ejemplo.com)
