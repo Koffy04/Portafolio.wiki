@@ -50,7 +50,7 @@ Por último decidimos dar roles de Relaciones Públicas a Jaime Donoso y a Sergi
 ### Inicio
 El problema a arreglar y desarrollar: tanto Jaime como Dan tenían que lograr la forma de llamar la atención de los jóvenes modificando el material educativo. Tras investigar en distintas páginas sobre diabetes y consultar con una profesora de Diseño de interfaces Usuarias, se logró crear un prototipo en Lovable, el cual fue aceptado por ambos clientes.
 
-![Lovable/ Tarjetas-Material Educativo](Lovable1.png)
+![Lovable/ Tarjetas-Material Educativo](https://github.com/Koffy04/Portafolio/blob/main/FDJ/Lovable1.png)
 
 Con esto, avanzamos al siguiente paso, el cual fue aplicar el prototipo.
 
@@ -58,9 +58,9 @@ Con esto, avanzamos al siguiente paso, el cual fue aplicar el prototipo.
 Para avanzar con la aplicación del prototipo necesitamos del entorno de producción, el cual fue en WordPress, y para poder editar los cambios en el código fue en CPanel.
 Tuvimos muchos problemas con WordPress, los cuales fueron comunicados, de los cuales el principal fue que el entorno se caía constantemente, generando nulo avance, al menos en la aplicación del prototipo durante 2 semanas de desarrollo. Además sufría problemas de DNS para acceder al entorno.
 
-![WordPress](Wordpress.png)
+![WordPress](https://github.com/Koffy04/Portafolio/blob/main/FDJ/Wordpress.png)
 
-![CPanel](Cpanel.png)
+![CPanel](https://github.com/Koffy04/Portafolio/blob/main/FDJ/Cpanel.png)
 
 Finalmente, cuando logramos solucionar los problemas y dar un avance significativo, ya se habían cumplido las semanas acordes a la planificación, siendo esto otro problema.
 
@@ -72,26 +72,25 @@ Adicionalmente, la situación de que se cayera el entorno de producción fue por
 
 Para solucionar esto solicitamos mayor cantidad de recursos asignados a nuestro entorno de desarrollo y tuvimos que apuntar localmente la dirección IP y el dominio del entorno para evitar que se nos cayera la página y que tuviera problemas de DNS, respectivamente.
 
-![Elementor, Editor Visual](Elementor.png)
+![Elementor, Editor Visual](https://github.com/Koffy04/Portafolio/blob/main/FDJ/Elementor.png)
 
 ### Desarrollo Final
 Una vez resueltos la mayoría de los problemas iniciales, nos encontramos en la fase de aplicar las ideas de los prototipos con las herramientas que teníamos. Particularmente fue Elementor Pro, un editor visual, por lo que no fue mayor problema en aplicar los detalles.
 
 La siguiente imagen es el prototipo o la idea de tarjetas en la copia de producción:
 
-![Entorno de Desarrollo/Material Educativo](FDJ.png)
+![Entorno de Desarrollo/Material Educativo](https://github.com/Koffy04/Portafolio/blob/main/FDJ/FDJ.png)
 
 Otra propuesta que dimos fue mostrar los libros de otras formas:
 
-![Lovable/Libros](Libros.png)
+![Lovable/Libros](https://github.com/Koffy04/Portafolio/blob/main/FDJ/Libros.png)
 
 Terminando así su aplicación final:
 
-![Entorno de Desarrollo/Libros](LibrosFDJ.png)
+![Entorno de Desarrollo/Libros](https://github.com/Koffy04/Portafolio/blob/main/FDJ/LibrosFDJ.png)
 
-Otras cosas que nosotros desarrollamos e implementamos con las herramientas entregadas fue rehacer el Header o cabecera de la página, ya que tenía problemas de un salto en la página molesto que puede afectar la experiencia del usuario. Todos estos cambios fueron aplicados exitosamente, tanto para material audiovisual, como para material en inglés y material educativo[^1].
+Otras cosas que nosotros desarrollamos e implementamos con las herramientas entregadas fue rehacer el Header o cabecera de la página, ya que tenía problemas de un salto en la página molesto que puede afectar la experiencia del usuario. Todos estos cambios fueron aplicados exitosamente, tanto para material audiovisual, como para material en inglés y material educativo.
 
-[^1]: Por saturación de imágenes no serán mostrados en este documento.
 
 ### Entorno y sus problemas
 Encontramos que la versión de la copia de producción que nos entregaron posee malas gestiones y otros problemas, como el renombramiento de secciones que ya tienen un estándar por sí mismas, dificultando mucho más el proceso de búsqueda y encuentro de secciones.
